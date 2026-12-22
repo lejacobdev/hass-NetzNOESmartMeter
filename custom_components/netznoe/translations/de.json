@@ -1,0 +1,21 @@
+{
+  "config": {
+    "error": {
+      "auth": "Benutzername oder Passwort ist falsch",
+      "connection_error": "Verbindung zu Netz NÖ nicht möglich",
+      "no_smartmeter": "Für dieses Konto wurde kein Smart Meter gefunden",
+      "not_active": "Smart Meter ist nicht aktiv"
+    },
+    "flow_title": "Netz NÖ Smart Meter",
+    "step": {
+      "user": {
+        "title": "Anmeldung bei Netz NÖ Smart Meter",
+        "description": "Gib deine Zugangsdaten für das Smart-Meter-Portal von Netz NÖ ein (smartmeter.netz-noe.at)",
+        "data": {
+          "username": "Benutzername",
+          "password": "Passwort"
+        }
+      }
+    }
+  }
+}
